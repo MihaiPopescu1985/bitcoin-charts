@@ -3,3 +3,16 @@ baseurl: "/bitcoin-charts"
 url: "https://mihaipopescu1985.github.io"
 permalink: /blog/:year/:month/:day/:title/
 excerpt_separator: "<!--more-->"
+exclude:
+  - assets
+  - _data
+  - _layouts
+  - _posts
+  - blog/index.md
+  - "*.md"
+  - "**/*.md"
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - .gitignore
+  - .githooks
